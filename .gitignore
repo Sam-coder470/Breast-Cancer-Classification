@@ -1,0 +1,2 @@
+# Ignorer les dossiers de checkpoints Jupyter
+.ipynb_checkpoints/
